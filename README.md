@@ -1,4 +1,4 @@
-![Daumzap](https://i.imgur.com/FOBQbYB.png "Daumzap")
+![Daumzap](https://i.imgur.com/FOBQbYB.png)
 
 ## Daumzap
 
@@ -35,19 +35,18 @@ Atualmente o Daumzap conta com integração nativa com:
 
 - **Rede Local**: Ideal para empresas que preferem rodar o sistema internamente.
 - **VPS**: Para quem busca facilidade de hospedagem em servidores externos.
-- **Tunelamento com CloudFlare**: Mais segurança e estabilidade.
-- **Docker (Standalone ou Swarm) + Portainer + Tunelamento CloudFlare**: Solução automatizada e escalável.
+- **Tunelamento com Cloudflare**: Mais segurança e estabilidade.
+- **Docker (Standalone ou Swarm) + Portainer + Tunelamento Cloudflare**: Solução automatizada e escalável.
 
 ---
 
 ## 🆓 Licença e Uso
 
-O **Daumzap é gratuito** e pode ser utilizado livremente.
+O **Daumzap é 100% gratuito**, com acesso liberado a todos os seus recursos, sem mensalidades, taxas ou necessidade de adquirir licenças.
 
-Caso queira **desbloquear todos os recursos**, entre em contato:
+Utilize, instale e aproveite todas as funcionalidades livremente!
 
-📧 **contato@daumzap.com.br**  
-🌐 **https://daumzap.com** | **https://daumzap.com.br**
+🌐 https://daumzap.com.br
 
 ---
 
@@ -92,6 +91,8 @@ O site oficial do WhatsApp pode ser encontrado em [whatsapp.com](https://whatsap
 
 - Usuário padrão: admin@daumzap.com
 - Senha: mudar@123
+
+---
 
 ## 🛠️ Instalação
 

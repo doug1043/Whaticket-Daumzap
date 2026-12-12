@@ -1,92 +1,131 @@
-Licença de Uso - Daumzap
+# Licença de Uso - Daumzap
 
-Termos e Condições para Cópia, Distribuição e Modificação
+**Termos e Condições de Uso, Cópia, Distribuição e Modificação**
 
-Introdução:
+## 1. Introdução
 
-Esta Licença de Uso regula os termos sob os quais você pode utilizar o software Daumzap. Ao utilizar o software, você aceita e concorda com todos os termos e condições estabelecidos nesta licença.
+Esta Licença de Uso estabelece os termos e condições para utilização do software Daumzap.
 
-Uso de Licença:
+Ao instalar, acessar ou utilizar o Daumzap, você declara estar ciente e de acordo com as condições descritas neste documento.
 
-O Daumzap está disponível em duas modalidades:
+## 2. Licença Gratuita
 
-Licença Básica (Gratuita)
+O **Daumzap é disponibilizado gratuitamente**, com acesso liberado a todos os recursos e funcionalidades do sistema.
 
-Licença Completa (Pagamento Único)
+- Não há cobrança de mensalidades ou taxas de licenciamento.
+- Não é necessário adquirir chaves de ativação ou licenças para utilizar o sistema.
+- Todas as funcionalidades estão disponíveis sem limitações comerciais impostas pela Daumzap.
+- O usuário pode instalar e utilizar o sistema em seu próprio ambiente.
+- O uso comercial, inclusive no modelo SaaS (Software como Serviço), é permitido, respeitadas as condições das licenças dos componentes utilizados no projeto.
 
-A Licença Básica permite o uso do sistema gratuitamente, porém com recursos reduzidos e/ou limitados.
+A gratuidade refere-se ao software Daumzap. Despesas com servidores, hospedagem, infraestrutura e serviços de terceiros são de responsabilidade do usuário.
 
-A Licença Completa permite o desbloqueio de todos os recursos do sistema, incluindo funcionalidades avançadas e opções completas de personalização.
+## 3. Origem e Base do Projeto
 
-Esta licença é válida apenas para o acesso ao instalador e à versão modificada do Whaticket, um projeto open source. A versão modificada é adaptada para permitir instalação local, uso de Docker com Portainer e tunelamento via Cloudflare.
+O Daumzap é baseado no **Whaticket Community**, um projeto de código aberto disponível no GitHub:
 
-O Whaticket é um projeto open source, disponível no GitHub através do link:
 https://github.com/canove/whaticket-community
 
-A Daumzap fornece uma versão adaptada para facilitar a instalação e utilização em ambientes locais.
+O Daumzap apresenta modificações e adaptações destinadas a ampliar funcionalidades e facilitar a instalação e utilização do sistema, incluindo:
 
-Modalidades de Licença
+- Instalação em ambientes locais.
+- Implantação utilizando Docker.
+- Gerenciamento por meio do Portainer.
+- Configuração de acesso externo por tunelamento via Cloudflare.
+- Personalizações e funcionalidades adicionais.
 
-1. Licença Básica (Gratuita)
-- O cliente pode realizar a instalação e utilizar o software gratuitamente.
-- O sistema possui recursos reduzidos e/ou limitados.
-- O código é fornecido de forma ofuscada e não pode ser modificado.
-- Não inclui funcionalidades completas de personalização e recursos avançados.
+Os componentes e códigos provenientes de projetos de terceiros permanecem sujeitos às respectivas licenças originais.
 
-2. Licença Completa (Pagamento Único)
-- O cliente realiza o pagamento de um valor único, sem mensalidade.
-- A licença é válida para 1 (uma) instalação do sistema.
-- O cliente desbloqueia todos os recursos do software, incluindo:
-- Recursos completos de personalização
+## 4. Uso, Cópia, Modificação e Distribuição
 
-Funcionalidades avançadas
+O usuário poderá utilizar o Daumzap gratuitamente, respeitando os direitos autorais e as licenças aplicáveis ao projeto e aos seus componentes.
 
-Possibilidade de uso comercial como SaaS (Software como Serviço)
-- O cliente poderá criar acessos para que terceiros (clientes finais) utilizem o sistema, desde que esta operação ocorra na instalação licenciada.
+As permissões de cópia, modificação e redistribuição devem respeitar as licenças dos respectivos componentes, incluindo a licença do projeto Whaticket Community.
 
-Proibição de Cópia, Modificação e Distribuição:
-- É estritamente proibido realizar engenharia reversa, descompilação ou desmontagem do software, em qualquer modalidade de licença.
+Nenhuma disposição deste documento tem como objetivo retirar direitos concedidos pelas licenças de código aberto aplicáveis.
 
-O cliente pode revender ou redistribuir chaves/licenças de acesso, desde que entre em contato com a Daumzap através do e-mail: contato@daumzap.com.br para que o processo seja devidamente registrado e autorizado.
+## 5. Uso Comercial
 
-Isenção de Responsabilidade:
+O Daumzap permite utilização comercial, inclusive para empresas e prestadores de serviços que desejem disponibilizar a plataforma para seus próprios clientes.
 
-O software é fornecido "como está", sem qualquer tipo de garantia, expressa ou implícita. Os autores e detentores dos direitos não serão responsáveis por quaisquer reivindicações, danos ou outras obrigações decorrentes do uso do software.
+O usuário poderá:
 
-O Daumzap utiliza a API Baileys, que não é uma API oficial do WhatsApp. O cliente reconhece que o uso desta API pode violar as diretrizes do WhatsApp e que a Daumzap não se responsabiliza por possíveis bloqueios, restrições ou penalizações aplicadas pelo WhatsApp devido ao uso do software.
+- Utilizar o sistema em sua própria empresa.
+- Disponibilizar acesso para terceiros.
+- Operar o sistema no modelo SaaS.
+- Oferecer serviços de implantação, hospedagem e gerenciamento do sistema.
 
+O usuário é responsável por garantir que sua operação esteja em conformidade com as licenças dos componentes utilizados, bem como com a legislação aplicável.
 
-Suporte e Assistência:
-- O suporte para instalação não está incluso em nenhuma modalidade de licença.
-- Caso o cliente deseje suporte para instalação, este serviço poderá ser contratado separadamente.
-- Qualquer outro suporte, como personalizações, manutenção ou consultoria, está sujeito a cobrança adicional.
-- O suporte adicional pode ser contratado mediante orçamento prévio.
+## 6. Isenção de Responsabilidade
 
+O software é fornecido "como está", sem garantias de qualquer natureza, expressas ou implícitas, na máxima extensão permitida pela legislação aplicável.
 
-Serviços de Terceiros:
+Os desenvolvedores e responsáveis pelo projeto não se responsabilizam por eventuais danos, perdas de dados, interrupções de serviço ou prejuízos decorrentes da utilização inadequada do software ou de falhas em ambientes e serviços externos.
 
-O Daumzap utiliza diversos serviços de terceiros para seu funcionamento, incluindo, mas não se limitando a:
+O Daumzap utiliza a biblioteca Baileys, que permite a comunicação com o WhatsApp Web e não constitui uma API oficial do WhatsApp.
 
-- Baileys - WhatsApp Web API
-- Redis
-- PostgreSQL
-- Docker
-- Nginx
-- Node.js
-- PM2
-- Certbot
+O usuário reconhece que a utilização de soluções não oficiais pode estar sujeita a restrições e alterações nas políticas da plataforma WhatsApp.
 
-Devido à dependência desses serviços de terceiros, o Daumzap não pode garantir 100% de disponibilidade ou pleno funcionamento contínuo do sistema. Eventuais falhas ou indisponibilidades nos serviços de terceiros podem impactar o desempenho ou funcionamento do Daumzap.
+A Daumzap não se responsabiliza por bloqueios, suspensões ou restrições aplicadas pelo WhatsApp em decorrência da utilização dessas integrações.
 
+## 7. Suporte e Assistência
 
-Solicitação de Licença:
+A disponibilização gratuita do Daumzap não inclui serviços obrigatórios de suporte técnico individualizado.
 
-Para utilizar o sistema Daumzap, é necessário solicitar uma chave de licença através do e-mail: contato@daumzap.com.br.
-Ou pelo site: https://daumzap.com.br
+Serviços adicionais poderão ser oferecidos separadamente, mediante contratação e orçamento prévio, incluindo:
 
+- Instalação e configuração.
+- Manutenção e atualização.
+- Personalizações específicas.
+- Consultoria técnica.
+- Gerenciamento de infraestrutura.
 
-Conclusão:
+A disponibilidade desses serviços é de responsabilidade da equipe Daumzap e poderá variar conforme a demanda.
 
-O uso do software Daumzap implica a aceitação incondicional dos termos desta licença. Qualquer violação dos termos resultará em medidas legais apropriadas.
+## 8. Serviços e Tecnologias de Terceiros
 
-© 2024 Daumzap. Todos os direitos reservados.
+O Daumzap utiliza diferentes tecnologias e serviços de terceiros para seu funcionamento, incluindo, mas não se limitando a:
+
+- Baileys - WhatsApp Web API.
+- Redis.
+- PostgreSQL.
+- Docker.
+- Nginx.
+- Node.js.
+- PM2.
+- Certbot.
+
+Cada componente permanece sujeito aos seus próprios termos de uso e licenças.
+
+Por depender de tecnologias e serviços externos, não é possível garantir disponibilidade ininterrupta ou funcionamento contínuo do sistema.
+
+Eventuais alterações, falhas, atualizações ou indisponibilidades nesses serviços poderão afetar o funcionamento do Daumzap.
+
+## 9. Instalação e Acesso
+
+O Daumzap pode ser obtido gratuitamente por meio dos canais oficiais:
+
+**Site:** https://daumzap.com.br
+
+**Instalador:** https://github.com/doug1043/Instalador-Daumzap
+
+Não é necessário solicitar autorização, adquirir uma licença ou entrar em contato com a equipe para obter uma chave de ativação.
+
+## 10. Alterações nesta Licença
+
+A Daumzap reserva-se o direito de atualizar este documento sempre que necessário, visando esclarecer condições de uso, incorporar novas informações ou adequar os termos às mudanças do projeto.
+
+As alterações serão disponibilizadas nos canais oficiais.
+
+## 11. Disposições Finais
+
+O uso do Daumzap implica ciência e concordância com os termos estabelecidos neste documento.
+
+Caso alguma disposição desta licença seja considerada inválida ou inaplicável, as demais disposições permanecerão válidas, na medida permitida pela legislação.
+
+---
+
+**© 2026 Daumzap.**
+
+Projeto independente, baseado em tecnologias e componentes de código aberto.
